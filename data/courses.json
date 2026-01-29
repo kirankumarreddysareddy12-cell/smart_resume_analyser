@@ -1,0 +1,7 @@
+{
+  "python": ["Python Bootcamp", "Advanced Python"],
+  "ml": ["Machine Learning A-Z", "ML with Python"],
+  "nlp": ["NLP Fundamentals"],
+  "react": ["React for Beginners"],
+  "sql": ["SQL Masterclass"]
+}

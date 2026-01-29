@@ -1,0 +1,13 @@
+python
+java
+sql
+ml
+nlp
+django
+flask
+aws
+git
+html
+css
+javascript
+react
